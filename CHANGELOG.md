@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   GHSA-c6wh-w8c3-cv3g) and minimatch to 11.0.9 (GHSA-cf2h-pxjq-68xw,
   GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75) by raising their
   `overrides` floors; c8 reaches both through test-exclude.
+- `package-lock.json` moves cross-spawn 7.0.6 to 7.1.1 through an
+  `overrides` entry (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f).
 
 ### Changed
 

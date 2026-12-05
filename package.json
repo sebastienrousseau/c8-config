@@ -54,7 +54,7 @@
     "c8": ">=8.0.0"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.9",
+    "@sebastienrousseau/config-kit": "^0.0.10",
     "c8": "^12.0.0"
   },
   "engines": {
@@ -67,7 +67,7 @@
     "nativeToolchain": "c8"
   },
   "overrides": {
-    "glob": "^14.0.2",
-    "minimatch": "^11.0.1"
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.9"
   }
 }

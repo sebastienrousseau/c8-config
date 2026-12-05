@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- `package-lock.json` moves glob 14.0.5 to 14.0.6 (GHSA-qxr8-q827-836c,
+  GHSA-c6wh-w8c3-cv3g) and minimatch to 11.0.9 (GHSA-cf2h-pxjq-68xw,
+  GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75) by raising their
+  `overrides` floors; c8 reaches both through test-exclude.
+
+### Changed
+
+- `@sebastienrousseau/config-kit` moves to 0.0.10 (#45).
+
 ## [0.0.9] - 2026-11-16
 
 ### Changed
